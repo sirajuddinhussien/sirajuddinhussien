@@ -29,7 +29,7 @@
 - 🏅 **IPMA Excellent Students Program (IESP)** recipient under **Majlis Amanah Rakyat (MARA)**
 - 📊 Striving **AI Engineer**, exploring computer system, data engineering ecosystems, cloud computing, and AI model agents
 - 🧮 Competed in **Kangaroo Maths 2026** and **International Mathematical Olympiad National Selection Test (IMONST) 2025**
-- 🤝 Former **Vice President II** of **Badan Wakil Pelajar (Student Representative Council)** at **MRSM Arau**
+- 🤝 Former **Vice President II** of **Student Representative Council** at **MRSM Arau**
 
 ### 🎓 Education
 
