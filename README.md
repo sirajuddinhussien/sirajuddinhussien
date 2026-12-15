@@ -11,7 +11,6 @@
 
 </div>
 
-<!-- OPTIONAL LOGO STRIP: Upload utm.png, mara.png, kmkn.png, and mrsm.png into an "assets" folder in this repo, then remove these comment tags to display them
 <p align="center">
   <img src="./assets/utm.png" alt="UTM" height="45" />
   &nbsp;&nbsp;&nbsp;
