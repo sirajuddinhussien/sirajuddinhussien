@@ -20,7 +20,6 @@
   &nbsp;&nbsp;&nbsp;
   <img src="./assets/mrsm.png" alt="MRSM Arau" height="45" />
 </p>
--->
 
 ---
 
