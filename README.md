@@ -2,7 +2,7 @@
 
 # Hi 👋, I'm Mohamad Sirajuddin Hussien
 
-### Data Engineering Student @ UTM | MARA IESP Scholar | Aspiring AI & Data Engineer
+### Data Engineering Student @ UTM | MARA IESP Scholar
 
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sirajuddin-hussien-914a25351)
 [![GitHub](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sirajuddinhussien)
