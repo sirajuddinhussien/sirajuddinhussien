@@ -16,7 +16,7 @@
 
 ### 👨‍💻 About me
 
-I'm a **first-year Data Engineering student** at **UTM**, building my foundation in programming and exploring the technologies that power artificial intelligent and model agents to support technology development.
+I'm a **first-year Data Engineering student** at **UTM**, building my foundation in programming and exploring the technologies that power artificial intelligent and model agents to support development and data-driven technologies.
 
 ### 🛠️ Languages I use
 
@@ -25,8 +25,9 @@ I'm a **first-year Data Engineering student** at **UTM**, building my foundation
 
 ### 🌱 Currently learning
 
-- ☁️ **Cloud Computing** — understanding cloud services and infrastructure
-- 🗄️ **Databases** — learning how data is stored, organized, and managed
+- **Cloud Computing** — understanding cloud services and infrastructure
+- **Programming** — learning fundamental of programming concepts
+- **Data Engineering Ecosystem** - utilizing lifecycle of data engineering 
 
 ### 📫 Let's connect
 
