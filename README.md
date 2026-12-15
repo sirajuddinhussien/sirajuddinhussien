@@ -35,11 +35,11 @@
 
 | Institution | Programme | Period |
 | :--- | :--- | :--- |
-| **Universiti Teknologi Malaysia (UTM)** | Bachelor of Computer Science (Data Engineering) with Honours | Oct 2026 – Present |
+| **Universiti Teknologi Malaysia (UTM)** | Bachelor in Computer Science (Data Engineering) with Honours | Oct 2026 – Present |
 | **Kolej MARA Kuala Nerang** | Foundation Program — **CGPA 4.00** | Jul 2025 – May 2026 |
 | **MRSM Arau** | Secondary Education (SPM: **6A+ 3A**) — **CGPA 3.89** | May 2023 – Jan 2025 |
 
-> At MRSM Arau, I served as **Vice President II** of the **Badan Wakil Pelajar (Student Representative Council)** and mentored peers in **Additional Mathematics** for **SPM 2024**, while competing in national mathematics competitions including **IMONST 2025** and **Kangaroo Maths 2026**.
+> At MRSM Arau, I served as **Vice President II** of the **Student Representative Council** and mentored peers in **Additional Mathematics** for **SPM 2024**.
 
 ### 💼 Experience & Involvement
 
