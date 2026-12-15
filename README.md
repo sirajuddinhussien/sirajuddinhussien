@@ -23,6 +23,11 @@ I'm a **first-year Data Engineering student** at **UTM**, building my foundation
 ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 
+### 🧰 Tech Tools
+
+![VS Code](https://custom-icon-badges.demolab.com/badge/VS%20Code-0078D7?style=flat-square&logo=vsc&logoColor=white)
+![Deeds Simulator](https://img.shields.io/badge/Deeds%20Simulator-2E7D32?style=flat-square)
+
 ### 🌱 Currently learning
 
 - **Cloud Computing** — understanding cloud services and infrastructure
@@ -36,5 +41,5 @@ I'm a **first-year Data Engineering student** at **UTM**, building my foundation
 
 ---
 
-<div align="center"><sub>Learning, building, and improving — one step at a time.</sub></div>
+<div align="center"><sub>Learning, building, and improving.</sub></div>
 
