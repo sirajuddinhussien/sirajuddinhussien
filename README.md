@@ -27,7 +27,7 @@
 
 - 🎓 Studying **Bachelor in Computer Science (Data Engineering) with Honours** at **Universiti Teknologi Malaysia (UTM)**
 - 🏅 **IPMA Excellent Students Program (IESP)** recipient under **Majlis Amanah Rakyat (MARA)**
-- 📊 Aspiring **Data Engineer**, exploring data engineering ecosystems, cloud computing, and AI model agents
+- 📊 Striving **AI Engineer**, exploring computer system, data engineering ecosystems, cloud computing, and AI model agents
 - 🧮 Competed in **Kangaroo Maths 2026** and **International Mathematical Olympiad National Selection Test (IMONST) 2025**
 - 🤝 Former **Vice President II** of **Badan Wakil Pelajar (Student Representative Council)** at **MRSM Arau**
 
