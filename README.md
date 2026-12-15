@@ -4,7 +4,7 @@
 
 ### Data Engineering Student @ UTM | IESP MARA Scholar
 
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sirajuddin-hussien-914a25351)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sirajuddinhussien)
 [![GitHub](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sirajuddinhussien)
 [![e-Portfolio](https://img.shields.io/badge/E--PORTFOLIO-FF5722?style=for-the-badge&logo=googlechrome&logoColor=white)](https://sirajuddinhussien.github.io)
 ![Location](https://img.shields.io/badge/JOHOR%20BAHRU%2C%20MALAYSIA-4A4A4A?style=for-the-badge&logo=googlemaps&logoColor=red)
