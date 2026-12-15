@@ -1,16 +1,39 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**sirajuddinhussien/sirajuddinhussien** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Mohamad Sirajuddin Hussien Bin Alminraz 👋
 
-Here are some ideas to get you started:
+### Year 1 · Bachelor in Computer Science (Data Engineering)
+**Universiti Teknologi Malaysia (UTM)** 🇲🇾
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+*Exploring how software, data, and technology can solve real-world problems.*
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sirajuddin-hussien-914a25351)
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:sirajuddin07@graduate.utm.my)
+
+</div>
+
+---
+
+### 👨‍💻 About me
+
+I'm a **first-year Data Engineering student** at **UTM**, building my foundation in programming and exploring the technologies that power artificial intelligent and model agents to support technology development.
+
+### 🛠️ Languages I use
+
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+
+### 🌱 Currently learning
+
+- ☁️ **Cloud Computing** — understanding cloud services and infrastructure
+- 🗄️ **Databases** — learning how data is stored, organized, and managed
+
+### 📫 Let's connect
+
+- **LinkedIn:** [Sirajuddin Hussien](www.linkedin.com/in/mohamad-sirajuddin-hussien-bin-alminraz-914a25351)
+- **Email:** [sirajuddinhussien@gmail.com](mailto:sirajuddinhussien@gmail.com)
+
+---
+
+<div align="center"><sub>Learning, building, and improving — one step at a time.</sub></div>
+
