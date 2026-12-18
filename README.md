@@ -51,7 +51,7 @@
 
 | Project | Description | Link |
 | :--- | :--- | :--- |
-| 🛠️ **SCST1133 Digital Tools** | Coursework repository for **SCST1133 Data Engineering Ecosystem** at UTM, covering data engineering workflows and digital productivity tools. | [Repository](https://github.com/sirajuddinhussien/scst1133-digital-tools) |
+| 🛠️ **SCST1133** | Coursework repository for **SCST1133 Data Engineering Ecosystem** at UTM, covering data engineering workflows and digital productivity tools. | [Repository](https://github.com/sirajuddinhussien/scst1133) |
 | 🌱 **Upcoming Data & AI Projects** | Currently building foundational projects in **C++**, **Python**, and data pipelines as part of Year 1 coursework. | — |
 
 ### 🧠 Skills
