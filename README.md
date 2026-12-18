@@ -52,7 +52,7 @@
 | Project | Description | Link |
 | :--- | :--- | :--- |
 | 🛠️ **SCST1133** | Coursework repository for **SCST1133 Data Engineering Ecosystem** at UTM, covering data engineering workflows and digital productivity tools. | [Repository](https://github.com/sirajuddinhussien/scst1133/tree/b05a3245980cef91884af88fed838c16b34d711e/submissions/section-02)|
-| 🌱 **SCSE1013** | Learning **C++**, **Python** and other Programming languages. | — |
+| 🌱 **SCSE1013** | Learning **C++**, **Python** and other Programming languages. | (https://github.com/sirajuddinhussien/SCSE1013) |
 
 ### 🧠 Skills
 
