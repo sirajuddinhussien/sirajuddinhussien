@@ -1,15 +1,16 @@
 <div align="center">
-  
+
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b0d11,55:0057d9,100:58a6ff&height=190&section=header&text=Sirajuddin%20Hussien&fontSize=42&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=Data%20Engineering%20%40%20UTM%20%C2%B7%20IESP%20MARA%20Scholar&descAlignY=60&descSize=16" width="100%" alt="Header Banner" />
 
 # Hi 👋, I'm Sirajuddin Hussien
+
 <a href="https://sirajuddinhussien.github.io">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2800&pause=1100&color=58A6FF&vCenter=true&width=680&height=34&lines=Data+Engineering+Undergraduate+%40+UTM;IESP+MARA+Scholar+%C2%B7+CGPA+4.00+Foundation;C%2B%2B+%C2%B7+Python+%C2%B7+Cloud+%26+Data-Driven+AI+Systems" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2800&pause=1100&color=58A6FF&center=true&vCenter=true&width=680&height=36&lines=Data+Engineering+Undergraduate+%40+UTM;IESP+MARA+Scholar+%C2%B7+CGPA+4.00+Foundation;C%2B%2B+%C2%B7+Python+%C2%B7+Cloud+%26+Data-Driven+AI+Systems" alt="Typing SVG" />
 </a>
 
 ### Data Engineering Student @ UTM | IESP MARA Scholar
 
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sirajuddinhussien)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sirajuddin-hussien-914a25351)
 [![GitHub](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sirajuddinhussien)
 [![e-Portfolio](https://img.shields.io/badge/E--PORTFOLIO-FF5722?style=for-the-badge&logo=googlechrome&logoColor=white)](https://sirajuddinhussien.github.io)
 ![Location](https://img.shields.io/badge/JOHOR%20BAHRU%2C%20MALAYSIA-4A4A4A?style=for-the-badge&logo=googlemaps&logoColor=red)
@@ -33,7 +34,7 @@
 - 👾 Full name: **Mohamad Sirajuddin Hussien Bin Alminraz**
 - 🎓 Studying **Bachelor in Computer Science (Data Engineering) with Honours** at **Universiti Teknologi Malaysia (UTM)**
 - 🏅 **IPMA Excellent Students Program (IESP)** recipient under **Majlis Amanah Rakyat (MARA)**
-- 📊 Striving **Data Engineer**, exploring computer system, data engineering ecosystems, cloud computing, and AI model agents
+- 📊 Aspiring **Data Engineer**, exploring computer systems, data engineering ecosystems, cloud computing, and AI model agents
 - 🧮 Competed in **Malaysia Testing Cup (Software and Web Testing) 2026** and **International Mathematical Olympiad National Selection Test (IMONST) 2025**
 
 ### 🎓 Education
@@ -41,9 +42,8 @@
 | Institution | Programme | Period |
 | :--- | :--- | :--- |
 | **Universiti Teknologi Malaysia (UTM)** | Bachelor in Computer Science (Data Engineering) with Honours | Oct 2026 – Present |
-| **Kolej MARA Kuala Nerang** | Foundation in Engineering and Technology-**CGPA 4.00** | Jul 2025 – May 2026 |
-| **MRSM Arau** | Secondary Education in Science stream (SPM: **6A+ 3A**)-**CGPA 3.89** | May 2023 – Jan 2025 |
-
+| **Kolej MARA Kuala Nerang** | Foundation in Engineering and Technology · **CGPA 4.00** | Jul 2025 – May 2026 |
+| **MRSM Arau** | Secondary Education in Science Stream (SPM: **6A+ 3A**) · **CGPA 3.89** | May 2023 – Jan 2025 |
 
 ### 💼 Experience & Involvement
 
@@ -54,8 +54,8 @@
 
 | Project | Description | Link |
 | :--- | :--- | :--- |
-| **SCST1133** | Coursework repository for **SCST1133 Data Engineering Ecosystem** at UTM, covering data engineering workflows and digital productivity tools. | [Repository](https://github.com/sirajuddinhussien/scst1133/tree/b05a3245980cef91884af88fed838c16b34d711e/submissions/section-02)|
-| **SCSE1013** | Learning **C++**, **Python** and other Programming languages. | [Lab Exercises](https://github.com/sirajuddinhussien/SCSE1013) |
+| **SCST1133** | Coursework repository for **SCST1133 Data Engineering Ecosystem** at UTM, covering data engineering workflows and digital productivity tools. | [Repository ↗](https://github.com/sirajuddinhussien/scst1133/tree/b05a3245980cef91884af88fed838c16b34d711e/submissions/section-02) |
+| **SCSE1013** | Learning **C++**, **Python**, and core programming fundamentals. | [Lab Exercises ↗](https://github.com/sirajuddinhussien/SCSE1013) |
 
 ### 🧠 Skills
 
@@ -78,23 +78,39 @@
 ![Microsoft Word](https://custom-icon-badges.demolab.com/badge/Microsoft%20Word-2B579A?style=flat-square&logo=ms-word&logoColor=white)
 ![Microsoft PowerPoint](https://custom-icon-badges.demolab.com/badge/Microsoft%20PowerPoint-B7472A?style=flat-square&logo=ms-powerpoint&logoColor=white)
 
-
 ### 📈 GitHub Stats
 
 <div align="center">
 
-<img height="175" src="https://github-readme-stats.vercel.app/api?username=sirajuddinhussien&show_icons=true&theme=default&hide_border=false" alt="GitHub Stats" />
-<img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sirajuddinhussien&layout=compact&theme=default&hide_border=false" alt="Top Languages" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=sirajuddinhussien&show_icons=true&theme=github_dark&bg_color=0d1117&border_color=30363d&title_color=58a6ff&icon_color=58a6ff" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=sirajuddinhussien&show_icons=true&theme=default&hide_border=false" />
+  <img height="175" src="https://github-readme-stats.vercel.app/api?username=sirajuddinhussien&show_icons=true&theme=default&hide_border=false" alt="GitHub Stats" />
+</picture>
 
-<br/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=sirajuddinhussien&layout=compact&theme=github_dark&bg_color=0d1117&border_color=30363d&title_color=58a6ff" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=sirajuddinhussien&layout=compact&theme=default&hide_border=false" />
+  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sirajuddinhussien&layout=compact&theme=default&hide_border=false" alt="Top Languages" />
+</picture>
 
-<img src="https://streak-stats.demolab.com/?user=sirajuddinhussien&theme=default" alt="GitHub Streak" />
+<br /><br />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=sirajuddinhussien&background=0d1117&border=30363d&stroke=30363d&ring=58a6ff&fire=58a6ff&currStreakNum=f0f6fc&sideNums=f0f6fc&currStreakLabel=58a6ff&sideLabels=c9d1d9&dates=8b949e" />
+  <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=sirajuddinhussien&theme=default" />
+  <img src="https://streak-stats.demolab.com/?user=sirajuddinhussien&theme=default" alt="GitHub Streak" />
+</picture>
 
 </div>
 
 ### 📊 Contribution Activity Graph
 
-[![Activity Graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=sirajuddinhussien&theme=github-compact&area=true)](https://github.com/sirajuddinhussien)
+<div align="center">
+  <a href="https://github.com/sirajuddinhussien">
+    <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=sirajuddinhussien&theme=github-compact&area=true" alt="Activity Graph" />
+  </a>
+</div>
 
 ### ⚡ Activity Log
 
@@ -103,7 +119,6 @@
 2. 💪 Opened PR [#3](https://github.com/drshahizan/scst1133/pull/3) in [drshahizan/scst1133](https://github.com/drshahizan/scst1133)
 3. ❌ Closed PR [#2](https://github.com/drshahizan/scst1133/pull/2) in [drshahizan/scst1133](https://github.com/drshahizan/scst1133)
 <!--END_SECTION:activity-->
-
 
 ### 📬 Connect With Me
 
@@ -117,9 +132,10 @@
 
 ---
 
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sirajuddinhussien/sirajuddinhussien/output/pacman-contribution-graph-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sirajuddinhussien/sirajuddinhussien/output/pacman-contribution-graph.svg">
-  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/sirajuddinhussien/sirajuddinhussien/output/pacman-contribution-graph.svg">
-</picture>
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sirajuddinhussien/sirajuddinhussien/output/pacman-contribution-graph-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sirajuddinhussien/sirajuddinhussien/output/pacman-contribution-graph.svg" />
+    <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/sirajuddinhussien/sirajuddinhussien/output/pacman-contribution-graph.svg" />
+  </picture>
+</div>
