@@ -112,6 +112,9 @@
 
 <div align="center"><sub>Learning, building, and improving — one step at a time.</sub></div>
 
+---
+
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sirajuddinhussien/sirajuddinhussien/output/pacman-contribution-graph-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sirajuddinhussien/sirajuddinhussien/output/pacman-contribution-graph.svg">
