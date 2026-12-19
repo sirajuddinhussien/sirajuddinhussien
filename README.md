@@ -1,6 +1,6 @@
 <div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b0d11,55:0057d9,100:58a6ff&height=190&section=header&text=Sirajuddin%20Hussien&fontSize=42&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=Data%20Engineering%20%40%20UTM%20%C2%B7%20IESP%20MARA%20Scholar&descAlignY=60&descSize=16" width="100%" alt="Header Banner" />
+  <img src="./assets/header.svg" width="100%" alt="Sirajuddin Hussien Header" />
+</div>
 
 # Hi 👋, I'm Sirajuddin Hussien
 
