@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi 👋, I'm Mohamad Sirajuddin Hussien
+# Hi 👋, I'm Mohamad Sirajuddin
 
 ### Data Engineering Student @ UTM | IESP MARA Scholar
 
