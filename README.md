@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi 👋, I'm Mohamad Sirajuddin
+# Hi 👋, I'm Sirajuddin Hussien
 
 ### Data Engineering Student @ UTM | IESP MARA Scholar
 
@@ -25,6 +25,7 @@
 
 ### 👨‍💻 About Me
 
+- 👾 Full name: **Mohamad Sirajuddin Hussien Bin Alminraz**
 - 🎓 Studying **Bachelor in Computer Science (Data Engineering) with Honours** at **Universiti Teknologi Malaysia (UTM)**
 - 🏅 **IPMA Excellent Students Program (IESP)** recipient under **Majlis Amanah Rakyat (MARA)**
 - 📊 Striving **AI Engineer**, exploring computer system, data engineering ecosystems, cloud computing, and AI model agents
