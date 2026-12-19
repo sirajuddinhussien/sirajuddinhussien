@@ -1,20 +1,29 @@
 <div align="center">
-  
+
   <img src="./assets/header.svg" width="100%" alt="Sirajuddin Hussien Header" />
-</div>
 
-# Hi 👋, I'm Sirajuddin Hussien
+  <h1>Hi 👋, I'm Sirajuddin Hussien</h1>
 
-<a href="https://sirajuddinhussien.github.io">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2800&pause=1100&color=58A6FF&center=true&vCenter=true&width=680&height=36&lines=Data+Engineering+Undergraduate+%40+UTM;IESP+MARA+Scholar+%C2%B7+CGPA+4.00+Foundation;C%2B%2B+%C2%B7+Python+%C2%B7+Cloud+%26+Data-Driven+AI+Systems" alt="Typing SVG" />
-</a>
+  <p>
+    <a href="https://sirajuddinhussien.github.io">
+      <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2800&pause=1100&color=58A6FF&center=true&vCenter=true&width=680&height=36&lines=Data+Engineering+Undergraduate+%40+UTM;IESP+MARA+Scholar+%C2%B7+CGPA+4.00+Foundation;C%2B%2B+%C2%B7+Python+%C2%B7+Cloud+%26+Data-Driven+AI+Systems" alt="Typing SVG" />
+    </a>
+  </p>
 
-### Data Engineering Student @ UTM | IESP MARA Scholar
+  <h3>Data Engineering Student @ UTM | IESP MARA Scholar</h3>
 
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sirajuddin-hussien-914a25351)
-[![GitHub](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sirajuddinhussien)
-[![e-Portfolio](https://img.shields.io/badge/E--PORTFOLIO-FF5722?style=for-the-badge&logo=googlechrome&logoColor=white)](https://sirajuddinhussien.github.io)
-![Location](https://img.shields.io/badge/JOHOR%20BAHRU%2C%20MALAYSIA-4A4A4A?style=for-the-badge&logo=googlemaps&logoColor=red)
+  <p>
+    <a href="https://www.linkedin.com/in/sirajuddin-hussien-914a25351">
+      <img src="https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    </a>
+    <a href="https://github.com/sirajuddinhussien">
+      <img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+    </a>
+    <a href="https://sirajuddinhussien.github.io">
+      <img src="https://img.shields.io/badge/E--PORTFOLIO-FF5722?style=for-the-badge&logo=googlechrome&logoColor=white" alt="e-Portfolio" />
+    </a>
+    <img src="https://img.shields.io/badge/JOHOR%20BAHRU%2C%20MALAYSIA-4A4A4A?style=for-the-badge&logo=googlemaps&logoColor=red" alt="Location" />
+  </p>
 
 </div>
 
