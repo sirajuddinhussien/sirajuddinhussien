@@ -1,8 +1,6 @@
 <div align="center">
   
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b0d11,55:0057d9,100:58a6ff&height=190&section=header&text=Sirajuddin%20Hussien&fontSize=42&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=Data%20Engineering%20%40%20UTM%20%C2%B7%20IESP%20MARA%20Scholar&descAlignY=60&descSize=16" width="100%" alt="Header Banner" />
-
-
 # Hi 👋, I'm Sirajuddin Hussien
 <a href="https://sirajuddinhussien.github.io">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2800&pause=1100&color=58A6FF&vCenter=true&width=680&height=34&lines=Data+Engineering+Undergraduate+%40+UTM;IESP+MARA+Scholar+%C2%B7+CGPA+4.00+Foundation;C%2B%2B+%C2%B7+Python+%C2%B7+Cloud+%26+Data-Driven+AI+Systems" alt="Typing SVG" />
