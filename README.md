@@ -36,8 +36,8 @@
 | Institution | Programme | Period |
 | :--- | :--- | :--- |
 | **Universiti Teknologi Malaysia (UTM)** | Bachelor in Computer Science (Data Engineering) with Honours | Oct 2026 – Present |
-| **Kolej MARA Kuala Nerang** | Foundation Program — **CGPA 4.00** | Jul 2025 – May 2026 |
-| **MRSM Arau** | Secondary Education (SPM: **6A+ 3A**) — **CGPA 3.89** | May 2023 – Jan 2025 |
+| **Kolej MARA Kuala Nerang** | Foundation in Engineering and Technology — **CGPA 4.00** | Jul 2025 – May 2026 |
+| **MRSM Arau** | Secondary Education in Science stream (SPM: **6A+ 3A**) — **CGPA 3.89** | May 2023 – Jan 2025 |
 
 
 ### 💼 Experience & Involvement
