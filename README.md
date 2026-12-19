@@ -63,15 +63,20 @@
 
 ### 🛠️ Languages & Tools
 
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![VS Code](https://custom-icon-badges.demolab.com/badge/VS%20Code-0078D7?style=flat-square&logo=vsc&logoColor=white)
-![Deeds Simulator](https://img.shields.io/badge/Deeds%20Simulator-2E7D32?style=flat-square)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+<a href="https://skillicons.dev">
+  <img src="https://skillicons.dev/icons?i=cpp,py,vscode,git,github" alt="Languages & Tools" />
+</a>
+
+**Microsoft Apps**
+
 ![Microsoft Excel](https://custom-icon-badges.demolab.com/badge/Microsoft%20Excel-217346?style=flat-square&logo=ms-excel&logoColor=white)
 ![Microsoft Word](https://custom-icon-badges.demolab.com/badge/Microsoft%20Word-2B579A?style=flat-square&logo=ms-word&logoColor=white)
 ![Microsoft PowerPoint](https://custom-icon-badges.demolab.com/badge/Microsoft%20PowerPoint-B7472A?style=flat-square&logo=ms-powerpoint&logoColor=white)
+
+<a href="https://skillicons.dev">
+  <img src="https://skillicons.dev/icons?i=cpp,py,vscode,git,github" alt="Languages & Tools" />
+</a>
+
 
 ### 📈 GitHub Stats
 
