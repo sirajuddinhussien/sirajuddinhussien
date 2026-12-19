@@ -36,8 +36,8 @@
 | Institution | Programme | Period |
 | :--- | :--- | :--- |
 | **Universiti Teknologi Malaysia (UTM)** | Bachelor in Computer Science (Data Engineering) with Honours | Oct 2026 – Present |
-| **Kolej MARA Kuala Nerang** | Foundation in Engineering and Technology — **CGPA 4.00** | Jul 2025 – May 2026 |
-| **MRSM Arau** | Secondary Education in Science stream (SPM: **6A+ 3A**) — **CGPA 3.89** | May 2023 – Jan 2025 |
+| **Kolej MARA Kuala Nerang** | Foundation in Engineering and Technology-**CGPA 4.00** | Jul 2025 – May 2026 |
+| **MRSM Arau** | Secondary Education in Science stream (SPM: **6A+ 3A**)-**CGPA 3.89** | May 2023 – Jan 2025 |
 
 
 ### 💼 Experience & Involvement
@@ -49,8 +49,8 @@
 
 | Project | Description | Link |
 | :--- | :--- | :--- |
-| 📈**SCST1133** | Coursework repository for **SCST1133 Data Engineering Ecosystem** at UTM, covering data engineering workflows and digital productivity tools. | [Repository](https://github.com/sirajuddinhussien/scst1133/tree/b05a3245980cef91884af88fed838c16b34d711e/submissions/section-02)|
-| 👾**SCSE1013** | Learning **C++**, **Python** and other Programming languages. | [Lab Exercises](https://github.com/sirajuddinhussien/SCSE1013) |
+| **SCST1133** | Coursework repository for **SCST1133 Data Engineering Ecosystem** at UTM, covering data engineering workflows and digital productivity tools. | [Repository](https://github.com/sirajuddinhussien/scst1133/tree/b05a3245980cef91884af88fed838c16b34d711e/submissions/section-02)|
+| **SCSE1013** | Learning **C++**, **Python** and other Programming languages. | [Lab Exercises](https://github.com/sirajuddinhussien/SCSE1013) |
 
 ### 🧠 Skills
 
