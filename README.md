@@ -29,14 +29,31 @@
 </div>
 
 <p align="center">
-  <img src="./assets/utm.png" alt="UTM" height="45" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/utm-dark.png" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/utm.png" />
+    <img src="./assets/utm.png" alt="UTM" height="52" />
+  </picture>
   &nbsp;&nbsp;&nbsp;
-  <img src="./assets/mara.png" alt="MARA" height="45" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/mara-dark.png" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/mara.png" />
+    <img src="./assets/mara.png" alt="MARA" height="52" />
+  </picture>
   &nbsp;&nbsp;&nbsp;
-  <img src="./assets/kmkn.png" alt="Kolej MARA Kuala Nerang" height="45" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/kmkn-dark.png" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/kmkn.png" />
+    <img src="./assets/kmkn.png" alt="Kolej MARA Kuala Nerang" height="52" />
+  </picture>
   &nbsp;&nbsp;&nbsp;
-  <img src="./assets/mrsm.png" alt="MRSM Arau" height="45" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/mrsm-dark.png" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/mrsm.png" />
+    <img src="./assets/mrsm.png" alt="MRSM Arau" height="52" />
+  </picture>
 </p>
+
 
 ---
 
