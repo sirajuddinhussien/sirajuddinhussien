@@ -82,8 +82,8 @@
 
 | Course Code | Description | Link |
 | :--- | :--- | :--- |
-| **SCST1133** | Coursework repository for **SCST1133 Data Engineering Ecosystem** at UTM, covering data engineering workflows and digital productivity tools. | [Repository ↗](https://github.com/sirajuddinhussien/scst1133/tree/b05a3245980cef91884af88fed838c16b34d711e/submissions/section-02) |
-| **SCSE1013** | Learning **C++**, **Python**, and core programming fundamentals. | [Lab Exercises ↗](https://github.com/sirajuddinhussien/SCSE1013) |
+| **SCST1133** | Coursework repository for **SCST1133 Data Engineering Ecosystem** at UTM, covering data engineering workflows. | [Repository↗](https://github.com/sirajuddinhussien/scst1133/tree/b05a3245980cef91884af88fed838c16b34d711e/submissions/section-02) |
+| **SCSE1013** | Learning **C++**, **Python**, and core programming fundamentals. | [Lab Exercises↗](https://github.com/sirajuddinhussien/SCSE1013) |
 
 ### 🧠 Skills
 
