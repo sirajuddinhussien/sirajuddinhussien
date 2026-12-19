@@ -156,7 +156,7 @@
 
 ---
 
-<div align="center"><sub>Learning, building, and improving — one step at a time.</sub></div>
+<div align="center"><sub>Non-stop leaping in tech knowledge.</sub></div>
 
 ---
 
