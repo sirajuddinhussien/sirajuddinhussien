@@ -1,92 +1,200 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="100%" height="100%">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 896 250" width="100%" role="img" aria-label="Sirajuddin Hussien Terminal Header">
   <defs>
+    <clipPath id="windowClip">
+      <rect x="1" y="1" width="894" height="248" rx="10" />
+    </clipPath>
+
+    <clipPath id="typeClip">
+      <g transform="translate(68, 46)">
+        <rect x="0" y="0" width="260" height="30" class="type-mask" />
+      </g>
+    </clipPath>
+
+    <pattern id="dotGrid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.8" fill="#30363d" opacity="0.45" />
+    </pattern>
+
     <style>
-      @import url('https://fonts.googleapis.com/css2?family=Inter:wght@700;800&amp;family=JetBrains+Mono:wght@500;700&amp;display=swap');
-      
-      .bg { fill: #0d1117; }
-      .grid { stroke: rgba(88, 166, 255, 0.05); stroke-width: 1; }
-      .text-name { font-family: 'Inter', sans-serif; font-weight: 800; font-size: 54px; fill: #ffffff; letter-spacing: -0.02em; text-anchor: middle; }
-      .text-sub { font-family: 'JetBrains Mono', monospace; font-weight: 500; font-size: 16px; fill: #58a6ff; letter-spacing: 0.12em; text-anchor: middle; }
-      .badge { font-family: 'JetBrains Mono', monospace; font-weight: 700; font-size: 11px; fill: rgba(88, 166, 255, 0.65); letter-spacing: 0.1em; }
-      
-      /* Keyframe animations */
-      @keyframes pulse {
-        0%, 100% { opacity: 0.4; }
-        50% { opacity: 1; filter: drop-shadow(0 0 12px rgba(88, 166, 255, 0.8)); }
+      .mono {
+        font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace;
       }
-      @keyframes flow {
-        from { stroke-dashoffset: 100; }
-        to { stroke-dashoffset: 0; }
+
+      .title-text {
+        font-size: 12px;
+        fill: #8b949e;
+        font-weight: 500;
       }
-      @keyframes beam {
-        0% { transform: translateX(-100%) translateY(0px); opacity: 0; }
-        50% { opacity: 0.7; }
-        100% { transform: translateX(100%) translateY(10px); opacity: 0; }
+
+      .cmd {
+        font-size: 13.5px;
+        font-weight: 500;
       }
-      
-      .animated-pulse { animation: pulse 4s infinite ease-in-out; }
-      .animated-flow { stroke-dasharray: 12, 12; animation: flow 5s infinite linear; }
-      .animated-beam { animation: beam 8s infinite ease-in-out; }
+
+      .hero-name {
+        font-size: 27px;
+        font-weight: 700;
+        letter-spacing: 1px;
+      }
+
+      .kv {
+        font-size: 13px;
+        font-weight: 400;
+      }
+
+      .prompt-end {
+        font-size: 13px;
+        font-weight: 500;
+      }
+
+      /* Typing reveal for initial command */
+      .type-mask {
+        transform-box: fill-box;
+        transform-origin: 0 0;
+        transform: scaleX(0);
+        animation: typeIn 1.1s steps(20, end) 0.25s forwards;
+      }
+
+      /* Staggered stdout lines */
+      .out-1 { opacity: 0; animation: fadeIn 0.25s ease-out 1.4s forwards; }
+      .out-2 { opacity: 0; animation: fadeIn 0.25s ease-out 1.6s forwards; }
+      .out-3 { opacity: 0; animation: fadeIn 0.25s ease-out 1.75s forwards; }
+      .out-4 { opacity: 0; animation: fadeIn 0.25s ease-out 1.9s forwards; }
+      .out-5 { opacity: 0; animation: fadeIn 0.2s ease-out 2.1s forwards; }
+
+      /* Infinite blinking cursor */
+      .cursor {
+        animation: blink 1.05s steps(2, start) infinite;
+      }
+
+      /* Subtle live status dot */
+      .live-dot {
+        animation: pulseDot 2.4s ease-in-out infinite;
+      }
+
+      /* Faint terminal scan sweep */
+      .scanline {
+        animation: scan 7s linear infinite;
+      }
+
+      @keyframes typeIn {
+        from { transform: scaleX(0); }
+        to { transform: scaleX(1); }
+      }
+
+      @keyframes fadeIn {
+        from { opacity: 0; transform: translateY(3px); }
+        to { opacity: 1; transform: translateY(0); }
+      }
+
+      @keyframes blink {
+        0%, 49% { opacity: 1; }
+        50%, 100% { opacity: 0; }
+      }
+
+      @keyframes pulseDot {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.35; }
+      }
+
+      @keyframes scan {
+        0% { transform: translateY(34px); opacity: 0; }
+        10% { opacity: 0.04; }
+        90% { opacity: 0.04; }
+        100% { transform: translateY(250px); opacity: 0; }
+      }
     </style>
-    <linearGradient id="blueGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#0057d9" stop-opacity="0.8"/>
-      <stop offset="50%" stop-color="#58a6ff" stop-opacity="1"/>
-      <stop offset="100%" stop-color="#0057d9" stop-opacity="0.8"/>
-    </linearGradient>
-    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
-      <feGaussianBlur stdDeviation="8" result="blur" />
-      <feComposite in="SourceGraphic" in2="blur" operator="over"/>
-    </filter>
   </defs>
 
-  <!-- Background -->
-  <rect width="1200" height="400" class="bg" />
-  
-  <!-- Network Grid -->
-  <g class="grid">
-    <line x1="0" y1="50" x2="1200" y2="50" />
-    <line x1="0" y1="100" x2="1200" y2="100" />
-    <line x1="0" y1="150" x2="1200" y2="150" />
-    <line x1="0" y1="200" x2="1200" y2="200" />
-    <line x1="0" y1="250" x2="1200" y2="250" />
-    <line x1="0" y1="300" x2="1200" y2="300" />
-    <line x1="0" y1="350" x2="1200" y2="350" />
-    <!-- Vertical Grid Lines -->
-    <line x1="100" y1="0" x2="100" y2="400" />
-    <line x1="200" y1="0" x2="200" y2="400" />
-    <line x1="300" y1="0" x2="300" y2="400" />
-    <line x1="400" y1="0" x2="400" y2="400" />
-    <line x1="500" y1="0" x2="500" y2="400" />
-    <line x1="600" y1="0" x2="600" y2="400" />
-    <line x1="700" y1="0" x2="700" y2="400" />
-    <line x1="800" y1="0" x2="800" y2="400" />
-    <line x1="900" y1="0" x2="900" y2="400" />
-    <line x1="1000" y1="0" x2="1000" y2="400" />
-    <line x1="1100" y1="0" x2="1100" y2="400" />
+  <!-- Terminal Window Frame -->
+  <g clip-path="url(#windowClip)">
+    <rect x="0" y="0" width="896" height="250" fill="#0d1117" />
+    <rect x="0" y="34" width="896" height="216" fill="url(#dotGrid)" />
+
+    <!-- Subtle moving scanline -->
+    <rect x="0" y="0" width="896" height="2" fill="#58a6ff" class="scanline" />
+
+    <!-- Top Title Bar -->
+    <rect x="0" y="0" width="896" height="34" fill="#161b22" />
+    <line x1="0" y1="34.5" x2="896" y2="34.5" stroke="#30363d" stroke-width="1" />
+
+    <!-- Window Controls -->
+    <circle cx="20" cy="17" r="5.5" fill="#ff5f56" />
+    <circle cx="38" cy="17" r="5.5" fill="#ffbd2e" />
+    <circle cx="56" cy="17" r="5.5" fill="#27c93f" />
+
+    <!-- Centered Window Title -->
+    <text x="448" y="21" text-anchor="middle" class="mono title-text">siraj@utm — zsh — ~/sirajuddinhussien</text>
+
+    <!-- Right Status Indicator -->
+    <circle cx="820" cy="17" r="3.5" fill="#3fb950" class="live-dot" />
+    <text x="830" y="21" class="mono title-text" style="fill:#3fb950;">online</text>
+
+    <!-- Command Prompt Line -->
+    <text x="28" y="65" class="mono cmd">
+      <tspan fill="#3fb950">➜</tspan>
+      <tspan fill="#58a6ff">  ~</tspan>
+    </text>
+    <g clip-path="url(#typeClip)">
+      <text x="72" y="65" class="mono cmd">
+        <tspan fill="#f0f6fc">./whoami.sh </tspan>
+        <tspan fill="#79c0ff">--profile</tspan>
+      </text>
+    </g>
+
+    <!-- Main Name Readout -->
+    <g class="out-1">
+      <text x="28" y="106" class="mono hero-name">
+        <tspan fill="#58a6ff">&gt;_ </tspan>
+        <tspan fill="#f0f6fc">SIRAJUDDIN HUSSIEN</tspan>
+      </text>
+      <line x1="28" y1="121" x2="868" y2="121" stroke="#21262d" stroke-width="1" />
+    </g>
+
+    <!-- Left Column: Profile Info -->
+    <g class="out-2">
+      <text x="28" y="145" class="mono kv">
+        <tspan fill="#79c0ff">degree</tspan><tspan fill="#8b949e">   : </tspan><tspan fill="#c9d1d9">B.CS (Data Engineering) @ UTM</tspan>
+      </text>
+    </g>
+    <g class="out-3">
+      <text x="28" y="168" class="mono kv">
+        <tspan fill="#79c0ff">scholar</tspan><tspan fill="#8b949e">  : </tspan><tspan fill="#c9d1d9">IESP MARA · CGPA 4.00 Found.</tspan>
+      </text>
+    </g>
+    <g class="out-4">
+      <text x="28" y="191" class="mono kv">
+        <tspan fill="#79c0ff">location</tspan><tspan fill="#8b949e"> : </tspan><tspan fill="#c9d1d9">Johor Bahru, Malaysia</tspan>
+      </text>
+    </g>
+
+    <!-- Center Divider -->
+    <line x1="472" y1="133" x2="472" y2="198" stroke="#21262d" stroke-width="1" class="out-2" />
+
+    <!-- Right Column: Code Config -->
+    <g class="out-2">
+      <text x="498" y="145" class="mono kv">
+        <tspan fill="#d2a8ff">stack</tspan><tspan fill="#8b949e">  = </tspan><tspan fill="#a5d6ff">["C++", "Python", "HTML/CSS"]</tspan>
+      </text>
+    </g>
+    <g class="out-3">
+      <text x="498" y="168" class="mono kv">
+        <tspan fill="#d2a8ff">focus</tspan><tspan fill="#8b949e">  = </tspan><tspan fill="#a5d6ff">["Data Eng", "Cloud", "AI"]</tspan>
+      </text>
+    </g>
+    <g class="out-4">
+      <text x="498" y="191" class="mono kv">
+        <tspan fill="#d2a8ff">status</tspan><tspan fill="#8b949e"> = </tspan><tspan fill="#3fb950">"building &amp; learning..."</tspan>
+      </text>
+    </g>
+
+    <!-- Active Bottom Prompt with Blinking Block Cursor -->
+    <g class="out-5">
+      <text x="28" y="228" class="mono prompt-end">
+        <tspan fill="#3fb950">siraj@utm</tspan><tspan fill="#8b949e">:</tspan><tspan fill="#58a6ff">~/data-eng</tspan><tspan fill="#8b949e">$ </tspan><tspan fill="#58a6ff" class="cursor">█</tspan>
+      </text>
+    </g>
   </g>
 
-  <!-- Flowing Data Pipelines -->
-  <path d="M-50,220 C200,320 400,120 700,280 C950,380 1050,150 1250,220" fill="none" stroke="url(#blueGrad)" stroke-width="2.5" class="animated-flow" />
-  <path d="M-50,180 C250,100 500,340 800,150 C1000,60 1100,280 1250,180" fill="none" stroke="rgba(88, 166, 255, 0.35)" stroke-width="1.5" class="animated-flow" style="animation-duration: 8s; animation-direction: reverse;" />
-
-  <!-- Constellation Nodes -->
-  <g class="animated-pulse">
-    <circle cx="210" cy="275" r="5" fill="#58a6ff" />
-    <circle cx="530" cy="170" r="4" fill="#58a6ff" />
-    <circle cx="710" cy="285" r="5.5" fill="#58a6ff" />
-    <circle cx="1020" cy="165" r="4.5" fill="#58a6ff" />
-  </g>
-
-  <!-- HUD Badges -->
-  <rect x="35" y="30" width="220" height="24" rx="4" fill="rgba(88, 166, 255, 0.06)" stroke="rgba(88, 166, 255, 0.3)" stroke-width="1"/>
-  <text x="45" y="46" class="badge">STATUS: ACTIVE // PIPELINE ONLINE</text>
-
-  <rect x="995" y="30" width="170" height="24" rx="4" fill="rgba(88, 166, 255, 0.06)" stroke="rgba(88, 166, 255, 0.3)" stroke-width="1"/>
-  <text x="1005" y="46" class="badge">UTM_JB // MALAYSIA</text>
-
-  <!-- Central Typography -->
-  <g filter="url(#glow)">
-    <text x="600" y="195" class="text-name">SIRAJUDDIN HUSSIEN</text>
-  </g>
-  <text x="600" y="240" class="text-sub">[ DATA ENGINEERING @ UTM • IESP MARA SCHOLAR ]</text>
+  <!-- Crisp Outer Window Border -->
+  <rect x="1" y="1" width="894" height="248" rx="10" fill="none" stroke="#30363d" stroke-width="1.5" />
 </svg>
