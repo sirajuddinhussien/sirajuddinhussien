@@ -73,10 +73,6 @@
 ![Microsoft Word](https://custom-icon-badges.demolab.com/badge/Microsoft%20Word-2B579A?style=flat-square&logo=ms-word&logoColor=white)
 ![Microsoft PowerPoint](https://custom-icon-badges.demolab.com/badge/Microsoft%20PowerPoint-B7472A?style=flat-square&logo=ms-powerpoint&logoColor=white)
 
-<a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=cpp,py,vscode,git,github" alt="Languages & Tools" />
-</a>
-
 
 ### 📈 GitHub Stats
 
