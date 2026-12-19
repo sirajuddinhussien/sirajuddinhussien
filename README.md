@@ -1,6 +1,7 @@
 <div align="center">
 
-    <img src="./assets/header.svg?v=2" width="100%" alt="Sirajuddin Hussien Header" />
+  <img src="./assets/header.svg?v=2" width="100%" alt="Sirajuddin Hussien Header" />
+
 
   <h1>Hi 👋, I'm Sirajuddin Hussien</h1>
 
