@@ -69,7 +69,7 @@
 ### 🛠️ Languages & Tools
 
 <a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=cpp,py,html,vscode,git,github" alt="Languages & Tools" />
+  <img src="https://skillicons.dev/icons?i=cpp,py,html,css,vscode,git,github" alt="Languages & Tools" />
 </a>
 
 **Microsoft Apps**
