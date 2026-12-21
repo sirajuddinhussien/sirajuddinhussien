@@ -143,9 +143,9 @@
 ### ⚡ Activity Log
 
 <!--START_SECTION:activity-->
-1. ❌ Closed PR [#1](https://github.com/sirajuddinhussien/sirajuddinhussien/pull/1) in [sirajuddinhussien/sirajuddinhussien](https://github.com/sirajuddinhussien/sirajuddinhussien)
-2. 💪 Opened PR [#1](https://github.com/sirajuddinhussien/sirajuddinhussien/pull/1) in [sirajuddinhussien/sirajuddinhussien](https://github.com/sirajuddinhussien/sirajuddinhussien)
-3. 💪 Opened PR [#3](https://github.com/drshahizan/scst1133/pull/3) in [drshahizan/scst1133](https://github.com/drshahizan/scst1133)
+1. 💪 Opened PR [#3](https://github.com/sirajuddinhussien/sirajuddinhussien.github.io/pull/3) in [sirajuddinhussien/sirajuddinhussien.github.io](https://github.com/sirajuddinhussien/sirajuddinhussien.github.io)
+2. ❌ Closed PR [#2](https://github.com/sirajuddinhussien/sirajuddinhussien.github.io/pull/2) in [sirajuddinhussien/sirajuddinhussien.github.io](https://github.com/sirajuddinhussien/sirajuddinhussien.github.io)
+3. 💪 Opened PR [#2](https://github.com/sirajuddinhussien/sirajuddinhussien.github.io/pull/2) in [sirajuddinhussien/sirajuddinhussien.github.io](https://github.com/sirajuddinhussien/sirajuddinhussien.github.io)
 <!--END_SECTION:activity-->
 
 ### 📬 Connect With Me
