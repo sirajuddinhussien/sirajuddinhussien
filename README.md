@@ -23,7 +23,7 @@
     <a href="https://sirajuddinhussien.github.io">
       <img src="https://img.shields.io/badge/E--PORTFOLIO-FF5722?style=for-the-badge&logo=googlechrome&logoColor=white" alt="e-Portfolio" />
     </a>
-    <img src="https://img.shields.io/badge/JOHOR%20BAHRU%2C%20MALAYSIA-4A4A4A?style=for-the-badge&logo=googlemaps&logoColor=red" alt="Location" />
+    
   </p>
 
 </div>
