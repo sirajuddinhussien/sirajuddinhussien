@@ -143,9 +143,9 @@
 ### ⚡ Activity Log
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#3](https://github.com/sirajuddinhussien/sirajuddinhussien.github.io/pull/3) in [sirajuddinhussien/sirajuddinhussien.github.io](https://github.com/sirajuddinhussien/sirajuddinhussien.github.io)
-2. ❌ Closed PR [#2](https://github.com/sirajuddinhussien/sirajuddinhussien.github.io/pull/2) in [sirajuddinhussien/sirajuddinhussien.github.io](https://github.com/sirajuddinhussien/sirajuddinhussien.github.io)
-3. 💪 Opened PR [#2](https://github.com/sirajuddinhussien/sirajuddinhussien.github.io/pull/2) in [sirajuddinhussien/sirajuddinhussien.github.io](https://github.com/sirajuddinhussien/sirajuddinhussien.github.io)
+1. ❌ Closed PR [#6](https://github.com/sirajuddinhussien/sirajuddinhussien.github.io/pull/6) in [sirajuddinhussien/sirajuddinhussien.github.io](https://github.com/sirajuddinhussien/sirajuddinhussien.github.io)
+2. 💪 Opened PR [#6](https://github.com/sirajuddinhussien/sirajuddinhussien.github.io/pull/6) in [sirajuddinhussien/sirajuddinhussien.github.io](https://github.com/sirajuddinhussien/sirajuddinhussien.github.io)
+3. ❌ Closed PR [#5](https://github.com/sirajuddinhussien/sirajuddinhussien.github.io/pull/5) in [sirajuddinhussien/sirajuddinhussien.github.io](https://github.com/sirajuddinhussien/sirajuddinhussien.github.io)
 <!--END_SECTION:activity-->
 
 ### 📬 Connect With Me
