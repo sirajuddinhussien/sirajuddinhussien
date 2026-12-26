@@ -111,15 +111,15 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=sirajuddinhussien&show_icons=true&theme=github_dark&bg_color=0d1117&border_color=30363d&title_color=58a6ff&icon_color=58a6ff" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=sirajuddinhussien&show_icons=true&theme=default&hide_border=false" />
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=sirajuddinhussien&show_icons=true&theme=default&hide_border=false" alt="GitHub Stats" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=sirajuddinhussien&show_icons=true&theme=github_dark&bg_color=0d1117&border_color=30363d&title_color=58a6ff&icon_color=58a6ff" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api?username=sirajuddinhussien&show_icons=true&theme=default&hide_border=false" />
+  <img height="175" src="https://github-stats-extended.vercel.app/api?username=sirajuddinhussien&show_icons=true&theme=default&hide_border=false" alt="GitHub Stats" />
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=sirajuddinhussien&layout=compact&theme=github_dark&bg_color=0d1117&border_color=30363d&title_color=58a6ff" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=sirajuddinhussien&layout=compact&theme=default&hide_border=false" />
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sirajuddinhussien&layout=compact&theme=default&hide_border=false" alt="Top Languages" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=sirajuddinhussien&layout=compact&theme=github_dark&bg_color=0d1117&border_color=30363d&title_color=58a6ff" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=sirajuddinhussien&layout=compact&theme=default&hide_border=false" />
+  <img height="175" src="https://github-stats-extended.vercel.app/api/top-langs/?username=sirajuddinhussien&layout=compact&theme=default&hide_border=false" alt="Top Languages" />
 </picture>
 
 <br /><br />
